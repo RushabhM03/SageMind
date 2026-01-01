@@ -1,0 +1,25 @@
+// filepath: d:\WebDev\AiMentalHealthComp\backend\tsconfig.json
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "ESNext",  // Capitalized
+    "target": "ES2020",  // Updated for better support
+    "types": ["node"],  // Added for Node.js types
+    "lib": ["ESNext"],  // Uncommented and updated
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "esModuleInterop": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "moduleResolution": "node"
+  }
+}

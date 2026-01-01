@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+button{
+    cursor: pointer;
+}
+
+/* src/index.css or App.css */
+.scrollbar-hide {
+  /* Firefox */
+  scrollbar-width: none;
+  /* Safari and Chrome */
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional: Show on hover */
+.scrollbar-hide-hover::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-hide-hover::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.6);
+  border-radius: 3px;
+}
