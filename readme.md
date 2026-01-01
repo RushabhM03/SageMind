@@ -111,42 +111,6 @@ http://localhost:5173   (or whatever dev server shows)
 
 ---
 
-## Project Structure
-
-.
-├── client/                       # React + TS frontend
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── ActiveChatInterface.tsx
-│   │   │   ├── NewChatInterface.tsx
-│   │   │   ├── ChatHistory.tsx
-│   │   │   ├── MentalHealthSummary.tsx
-│   │   │   ├── MentalHealthNews.tsx
-│   │   │   ├── MoodTracker.tsx
-│   │   │   └── MoodAnalytics.tsx
-│   │   ├── context/
-│   │   │   └── TherapyProvider.tsx
-│   │   ├── hooks/
-│   │   │   ├── useTherapy.ts
-│   │   │   └── useAuth.ts
-│   │   └── App.tsx
-│   └── ...
-└── server/                      # Node + Express backend
-    ├── src/
-    │   ├── routes/
-    │   │   ├── auth.ts
-    │   │   ├── therapy.ts
-    │   │   └── mood.ts
-    │   ├── services/
-    │   │   ├── therapyService.ts
-    │   │   └── therapySummary.ts
-    │   ├── models/
-    │   ├── middleware/
-    │   └── index.ts
-    └── ...
-
----
-
 ## Key Services
 
 Therapy Response
@@ -201,7 +165,3 @@ It is not a substitute for professional diagnosis, treatment, or emergency help.
 If you are in crisis, contact your local emergency number or crisis hotline immediately.
 
 ---
-
-## License
-
-MIT (or another license of your choice).
