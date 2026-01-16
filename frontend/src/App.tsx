@@ -8,10 +8,11 @@ import MoodTracker from "./components/MoodTracker";
 import MoodAnalytics from "./components/MoodAnalytics";
 import LoginModal from "./components/LoginModal";
 import MentalHealthSummary from "./components/MentalHealthSummary"; 
-import { Heart, Shield, MessageSquare } from "lucide-react"; // ✅ MessageSquare ADDED
+import { Heart, Shield } from "lucide-react"; // ✅ MessageSquare ADDED
 import { motion } from "framer-motion";
 import { useTherapyContext } from "./context/TherapyProvider";
 import MentalHealthNews from "./components/MentalHealthNews";
+import CalmMusicCard from "./components/MusicPlayer";
 
 function App() {
   const { loadConversations } = useTherapyContext();
@@ -206,6 +207,8 @@ function App() {
               )}
             </div>
             <MentalHealthSummary />
+
+            <CalmMusicCard />
           </div>
 
           {/* Mood & Analytics */}
